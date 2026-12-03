@@ -11,7 +11,7 @@
 
   /* ---------- DATA ---------- */
   var PROJECTS = [
-    { id: 'anino', name: 'Anino Cloud', no: '01', cats: ['brand'], img: 'anino.png', bg: '#000000', fg: '#00CCFF',
+    { id: 'anino', name: 'Anino Cloud', no: '01', cats: ['brand'], img: 'https://raw.githubusercontent.com/aninocloud-svg/addi-portfolio/main/anino.png', bg: '#000000', fg: '#00CCFF',
       ind: 'Information Technology, Digital Solutions & Business Technology',
       tag: 'A modern identity for a digital solutions company.',
       over: 'Anino Cloud is a digital solutions company that helps businesses improve their operations, strengthen their digital presence and adopt modern technology, from startups setting up online to established organisations that need more advanced digital infrastructure.',
@@ -21,7 +21,7 @@
       apps: ['Corporate website and landing pages', 'Software and application interfaces', 'Company presentations and proposals', 'Social media marketing', 'Digital advertisements', 'Business cards and letterheads', 'Email signatures'],
       role: ['Worked on the visual identity and branding direction', 'Developed logo and corporate design concepts', 'Explored modern technology-inspired visual elements', 'Focused on professional presentation and consistency', 'Considered how the identity translates across digital products'],
       pal: [['#000000', 'Black', 3], ['#00CCFF', 'Cyan', 2], ['#8C8C8C', 'Grey', 1]] },
-    { id: 'lobonyx', name: 'LOBONYX', no: '02', cats: ['brand'], img: 'lobonyx.png', bg: '#000000', fg: '#FFFFFF',
+    { id: 'lobonyx', name: 'LOBONYX', no: '02', cats: ['brand'], img: 'https://raw.githubusercontent.com/aninocloud-svg/addi-portfolio/main/lobonyx.png', bg: '#000000', fg: '#FFFFFF',
       ind: 'Sports, Football Development & Athlete Training',
       tag: 'Wolf and onyx: a minimalist sports brand built to expand.',
       over: 'Lobonyx is a sports development brand built around football education, player development, athletic performance and long-term sporting excellence. As an academy it runs structured programmes for young players, aiming to develop disciplined, confident, well-rounded athletes.',
@@ -31,7 +31,7 @@
       apps: ['Football kits and training uniforms', 'Academy merchandise and sportswear', 'Social media and digital advertising', 'Business stationery and documents', 'Banners, signage and promotional materials', 'Future sports divisions'],
       role: ['Developed the primary logo concept and visual direction', 'Explored the wolf and onyx symbolism', 'Designed a minimalist, versatile identity', 'Worked on colour combinations and consistency', 'Planned for future expansion and practical applications'],
       pal: [['#000000', 'Black', 3], ['#FFFFFF', 'White', 2], ['#830C24', 'Burgundy', 2], ['#003D3D', 'Dark green', 2], ['#FEEFDD', 'Cream', 1]] },
-    { id: 'dashpro', name: 'Dash Pro', no: '03', cats: ['brand'], img: 'dashpro.png', bg: '#F4EEE9', fg: '#755161',
+    { id: 'dashpro', name: 'Dash Pro', no: '03', cats: ['brand'], img: 'https://raw.githubusercontent.com/aninocloud-svg/addi-portfolio/main/dashpro.png', bg: '#F4EEE9', fg: '#755161',
       ind: 'Food & Beverage, Healthy Eating, Café & Meal Solutions',
       tag: 'Food branding and packaging with energy and freshness.',
       over: 'Dash Pro is a food and lifestyle brand for customers who value convenience, quality, variety and healthier eating. It brings the convenience of a modern café together with lifestyle-led food choices for fitness enthusiasts, busy professionals and anyone after balanced meals.',
@@ -42,7 +42,7 @@
       role: ['Developed visual branding concepts for the food business', 'Worked on logo design and brand presentation', 'Explored colours and typography suited to food', 'Created promotional and marketing design concepts', 'Considered digital and physical packaging applications'],
       links: [['https://adnanakram1390-svg.github.io/Dashpro-website/', 'Visit the Dash Pro website']],
       pal: [['#F4EEE9', 'Oat', 2], ['#DDCAB3', 'Sand', 2], ['#755161', 'Plum', 2], ['#014C4C', 'Deep teal', 2]] },
-    { id: 'diwan', name: 'Al Diwan Estates', no: '04', cats: ['brand'], img: 'diwan.png', bg: '#FFFFFF', fg: '#840036',
+    { id: 'diwan', name: 'Al Diwan Estates', no: '04', cats: ['brand'], img: 'https://raw.githubusercontent.com/aninocloud-svg/addi-portfolio/main/diwan.png', bg: '#FFFFFF', fg: '#840036',
       ind: 'Real Estate, Property Marketing & Luxury Property Consultancy',
       tag: 'A luxury real estate identity built on simplicity and refinement.',
       over: 'Al Diwan Estates is a real estate brand positioned around luxury, sophistication, modern architecture and premium property experiences, presenting high-end residential and commercial properties to clients who want quality, exclusivity and refined investment.',
@@ -53,7 +53,7 @@
       role: ['Developed the luxury branding direction', 'Explored modern, sophisticated logo concepts', 'Worked on premium typography and colour combinations', 'Designed layouts for luxury property marketing', 'Kept a consistent approach across corporate and promotional materials'],
       links: [['https://adnanakram1390-svg.github.io/aldiwan-solutions/', 'Visit the Al Diwan website']],
       pal: [['#840036', 'Burgundy', 3], ['#6D6D6D', 'Grey', 2], ['#F2F2F2', 'Silver', 2], ['#FFFFFF', 'White', 1]] },
-    { id: 'bvtcs', name: 'BVTCS', no: '05', cats: ['corp'], img: 'bvtcs.png', bg: '#F4F4F4', fg: '#2E3191',
+    { id: 'bvtcs', name: 'BVTCS', no: '05', cats: ['corp'], img: 'https://raw.githubusercontent.com/aninocloud-svg/addi-portfolio/main/bvtcs.png', bg: '#F4F4F4', fg: '#2E3191',
       ind: 'Business Consultancy, PRO Services, Visa Services, Company Formation & Digital Solutions',
       tag: 'One corporate identity carrying four service divisions.',
       over: 'Bright Vision Trading, Contracting & Services is a multi-service business that simplifies business operations and administrative processes by putting essential services on one professional platform.',
@@ -118,7 +118,7 @@
   function artHTML(p, small) {
     if (p.art === 'flock') return '<div class="art-flock"><i></i><i></i><i></i><b>Flock</b></div>';
     if (p.art === 'fit') return '<div class="art-fit"><b>Fit Journal</b><span style="--w:82%;--c:#F28C28"></span><span style="--w:64%;--c:#1A8A8A"></span><span style="--w:46%;--c:#353935"></span></div>';
-    return '<img src="' + p.img + '" alt="' + esc(p.name) + ' logo" loading="lazy">';
+    return '<img src="' + p.img + '" alt="' + esc(p.name) + ' logo" loading="eager">';
   }
 
   /* ---------- progress, nav ---------- */
@@ -384,7 +384,7 @@
     var p = PROJECTS[i]; curIdx = i;
     var prev = PROJECTS[(i + PROJECTS.length - 1) % PROJECTS.length], next = PROJECTS[(i + 1) % PROJECTS.length];
     mBody.innerHTML =
-      '<div class="m-cover" style="background:' + p.bg + ';color:' + p.fg + '">' + (p.art ? '<div class="art">' + artHTML(p) + '</div>' : artHTML(p).replace(' loading="lazy"', '')) + '</div>' +
+      '<div class="m-cover" style="background:' + p.bg + ';color:' + p.fg + '">' + (p.art ? '<div class="art">' + artHTML(p) + '</div>' : artHTML(p).replace(' loading="eager"', '')) + '</div>' +
       '<div class="m-in">' +
       '<div class="m-head"><p>Case study ' + p.no + ' / 0' + PROJECTS.length + '</p><h2 id="mTitle">' + esc(p.name) + '</h2><div class="m-cats">' + p.cats.map(function (c) { return '<span>' + CAT_NAME[c] + '</span>'; }).join('') + '<span>' + esc(p.ind) + '</span></div></div>' +
       '<div class="m-sec"><h4>Overview</h4><p>' + esc(p.over) + '</p></div>' +
