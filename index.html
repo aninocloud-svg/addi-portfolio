@@ -151,7 +151,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
   <div class="stage" id="stage">
     <svg class="tri" id="tri" viewBox="0 0 700 700" aria-hidden="true"><circle cx="350" cy="350" r="340"/><circle cx="350" cy="350" r="300"/></svg>
-    <div class="photo"><img src="img/profile.jpg" alt="Portrait of Addi, graphic designer"></div>
+    <div class="photo"><img src="profile.jpg" alt="Portrait of Addi, graphic designer"></div>
     <div class="tag">Designing since<b>2014</b></div>
   </div>
 </div>
@@ -513,7 +513,7 @@ var P=[
 ];
 function lum(h){var n=parseInt(h.slice(1),16),r=n>>16&255,g=n>>8&255,b=n&255;return (.299*r+.587*g+.114*b)/255}
 function tile(p,t){
-  var mk='<span class="lg'+(p.round?' round':'')+'" style="--lb:'+p.lb+'"><img src="img/'+p.logo+'.png" alt="'+p.name+' logo" loading="lazy"></span>';
+  var mk='<span class="lg'+(p.round?' round':'')+'" style="--lb:'+p.lb+'"><img src="'+p.logo+'.png" alt="'+p.name+' logo" loading="lazy"></span>';
   var st='--b:'+(t.k==='logo'?p.lb:(t.bg||p.tb))+';--f:'+(t.f||p.f)+';--a:'+p.a,pc=p.pal.map(function(x){return x[0]}),body='';
   var k=t.k;
   if(k==='web')body='<div class="bar"><i></i><i></i><i></i></div><div class="wbody"><div><h5>'+t.t+'</h5><span class="pill">'+t.c+'</span></div><div class="orb">'+mk+'</div></div>';
@@ -533,8 +533,8 @@ $('#plist').innerHTML=P.map(function(p,i){
   '<div class="shots rv">'+p.tiles.map(function(t){return tile(p,t)}).join('')+'</div></div></div></section>'}).join('');
 
 /* brands gallery + orbit */
-$('#gal').innerHTML=P.map(function(p,i){return '<a class="gc rv" href="#pr-'+p.id+'"><span class="fr" style="--lb:'+p.lb+'"><img src="img/'+p.logo+'.png" alt="'+p.name+' logo" loading="lazy"></span><span class="cap">'+p.name+'<span>0'+(i+1)+'</span></span><small>'+p.svc.join(' · ')+'</small></a>'}).join('');
-$('#spin').innerHTML=P.map(function(p,i){return '<a class="it" href="#pr-'+p.id+'" style="--r:'+(i*60)+'deg" aria-label="'+p.name+'"><span class="lg'+(p.round?' round':'')+'" style="--lb:'+p.lb+'"><img src="img/'+p.logo+'.png" alt="'+p.name+'" loading="lazy"></span></a>'}).join('');
+$('#gal').innerHTML=P.map(function(p,i){return '<a class="gc rv" href="#pr-'+p.id+'"><span class="fr" style="--lb:'+p.lb+'"><img src="'+p.logo+'.png" alt="'+p.name+' logo" loading="lazy"></span><span class="cap">'+p.name+'<span>0'+(i+1)+'</span></span><small>'+p.svc.join(' · ')+'</small></a>'}).join('');
+$('#spin').innerHTML=P.map(function(p,i){return '<a class="it" href="#pr-'+p.id+'" style="--r:'+(i*60)+'deg" aria-label="'+p.name+'"><span class="lg'+(p.round?' round':'')+'" style="--lb:'+p.lb+'"><img src="'+p.logo+'.png" alt="'+p.name+'" loading="lazy"></span></a>'}).join('');
 /* menu */
 var mp=$('#mpanel'),mt=$('#mtab');function menu(o){mp.classList.toggle('open',o);mt.setAttribute('aria-expanded',o)}
 mt.addEventListener('click',function(){menu(true)});$('#mx').addEventListener('click',function(){menu(false)});
@@ -603,7 +603,7 @@ function drawBg(){bx.clearRect(0,0,BW,BH);var L=150*DP,tm=performance.now()/1000
 drawBg();document.addEventListener('visibilitychange',function(){if(!document.hidden&&!reduce)drawBg()});
 
 /* scroll-scrubbed film */
-var LG={};['bvtcs','lobonyx','diwan'].forEach(function(n){var i=new Image();i.onload=function(){if(typeof drawFilm==='function')drawFilm(lastP)};i.src='img/'+n+'.png';LG[n]=i});
+var LG={};['bvtcs','lobonyx','diwan'].forEach(function(n){var i=new Image();i.onload=function(){if(typeof drawFilm==='function')drawFilm(lastP)};i.src=''+n+'.png';LG[n]=i});
 var fc=$('#fc'),fx=fc.getContext('2d'),FW,FH,FD=Math.min(2,devicePixelRatio||1);
 function frs(){var r=fc.getBoundingClientRect();FW=fc.width=Math.max(1,r.width*FD);FH=fc.height=Math.max(1,r.height*FD);drawFilm(lastP)}
 var lastP=0;
