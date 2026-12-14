@@ -603,7 +603,7 @@ function drawBg(){bx.clearRect(0,0,BW,BH);var L=150*DP,tm=performance.now()/1000
 drawBg();document.addEventListener('visibilitychange',function(){if(!document.hidden&&!reduce)drawBg()});
 
 /* scroll-scrubbed film */
-var LG={};['bvtcs','lobonyx','diwan'].forEach(function(n){var i=new Image();i.onload=function(){if(typeof drawFilm==='function')drawFilm(lastP)};i.src=''+n+'.png';LG[n]=i});
+var LG={};['bvtcs','lobonyx','diwan'].forEach(function(n){var i=new Image();i.onload=function(){if(typeof drawFilm==='function')drawFilm(lastP)};i.src=n+'.png';LG[n]=i});
 var fc=$('#fc'),fx=fc.getContext('2d'),FW,FH,FD=Math.min(2,devicePixelRatio||1);
 function frs(){var r=fc.getBoundingClientRect();FW=fc.width=Math.max(1,r.width*FD);FH=fc.height=Math.max(1,r.height*FD);drawFilm(lastP)}
 var lastP=0;
